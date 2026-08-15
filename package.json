@@ -1,0 +1,12 @@
+{
+  "name": "api-ui-hybrid-testing-framework",
+  "version": "1.0.0",
+  "description": "Company-level Cypress framework combining API testing (cy.request) with UI verification using POM, Custom Commands, and Fixtures",
+  "scripts": {
+    "cy:open": "cypress open",
+    "cy:run": "cypress run"
+  },
+  "devDependencies": {
+    "cypress": "^13.6.0"
+  }
+}
